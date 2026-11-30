@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#123c35">
+
+    <title>Planejamento e Organização Financeira</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main class="caixa-principal">
+
+    <!-- TELA INICIAL -->
+    <section id="tela-inicial" class="tela ativa">
+
+        <div class="ampulheta" aria-hidden="true">💰</div>
+
+        <p class="subtitulo">SEU DINHEIRO, SUAS ESCOLHAS</p>
+
+        <h1>
+            PLANEJAMENTO<br>
+            <span>FINANCEIRO</span>
+        </h1>
+
+        <div class="ornamento">✦ ━━━━━━━━━ ✦</div>
+
+        <p class="descricao">
+            Organize seu dinheiro, defina objetivos e faça escolhas
+            conscientes para construir um futuro mais tranquilo.
+        </p>
+
+        <button id="botao-iniciar" class="botao botao-principal">
+            <span>▶</span> COMEÇAR
+        </button>
+
+        <button id="botao-como-jogar" class="botao botao-secundario">
+            ◇ COMO JOGAR
+        </button>
+
+    </section>
+
+    <!-- TELA DA MISSÃO -->
+    <section id="tela-missao" class="tela">
+
+        <div class="ampulheta" aria-hidden="true">📊</div>
+
+        <p class="etiqueta">SEU PLANO FINANCEIRO</p>
+
+        <h2>Escolha seu percurso</h2>
+
+        <p class="descricao">
+            Pratique hábitos de organização financeira ou descubra como
+            planejar metas e se preparar para imprevistos.
+        </p>
+
+        <div class="seletor-percurso" aria-label="Escolha um percurso">
+            <button type="button" class="botao percurso-selecionado" data-percurso="A" aria-pressed="true">
+                PERCURSO 1 — ORGANIZANDO MEU DINHEIRO
+            </button>
+            <button type="button" class="botao" data-percurso="B" aria-pressed="false">
+                PERCURSO 2 — PLANEJANDO MEUS OBJETIVOS
+            </button>
+        </div>
+
+        <ul class="instrucoes">
+            <li>Complete 15 desafios sobre finanças do dia a dia.</li>
+            <li>Escolha a alternativa que faz mais sentido para o orçamento.</li>
+            <li>Acertos recuperam energia; erros reduzem sua energia.</li>
+        </ul>
+
+        <button id="botao-comecar-missao" class="botao botao-principal">
+            <span>▶</span> COMEÇAR DESAFIO
+        </button>
+
+        <button id="botao-cancelar-missao" class="botao botao-secundario">
+            VOLTAR AO INÍCIO
+        </button>
+
+    </section>
+
+    <!-- TELA DE INSTRUÇÕES -->
+    <section id="tela-instrucoes" class="tela">
+
+        <p class="etiqueta">GUIA DO PARTICIPANTE</p>
+
+        <h2>Como funciona?</h2>
+
+        <p class="texto-instrucao">
+            Um desafio rápido para aprender a cuidar melhor do seu dinheiro.
+        </p>
+
+        <ul class="instrucoes">
+            <li>Leia atentamente cada situação apresentada.</li>
+
+            <li>Escolha uma das três alternativas disponíveis.</li>
+
+            <li>Acertos aumentam sua pontuação e recuperam energia.</li>
+
+            <li>Erros reduzem sua energia; se ela chegar a zero, você pode tentar novamente.</li>
+
+            <li>Leia as explicações e use as dicas para fazer escolhas conscientes.</li>
+
+            <li>Acumule pontos e descubra hábitos financeiros saudáveis!</li>
+        </ul>
+
+        <button id="botao-voltar" class="botao botao-principal">
+            VOLTAR AO INÍCIO
+        </button>
+
+    </section>
+
+
+    <!-- TELA DO JOGO -->
+    <section id="tela-jogo" class="tela">
+
+        <header class="cabecalho-jogo">
+
+            <span class="marca">💰 VIDA FINANCEIRA</span>
+
+            <span id="contador">DESAFIO 01</span>
+            <span id="energia" aria-live="polite">ENERGIA 100%</span>
+
+        </header>
+
+
+        <!-- BARRA DE PROGRESSO -->
+        <div class="progresso" role="progressbar" aria-label="Progresso dos desafios" aria-valuemin="0" aria-valuemax="15" aria-valuenow="0">
+            <div id="barra-progresso"></div>
+        </div>
+
+
+        <p id="epoca" class="etiqueta">
+            MISSÃO DE INVESTIGAÇÃO
+        </p>
+
+        <h2 id="titulo-epoca">
+            O alerta suspeito
+        </h2>
+
+        <p id="numero-pergunta" class="numero-pergunta">
+            PERGUNTA 1 DE 15
+        </p>
+
+
+        <!-- PERGUNTA -->
+        <div class="caixa-perguntas"></div>
+
+
+        <!-- ALTERNATIVAS -->
+        <div class="caixa-alternativas"></div>
+
+
+        <!-- FEEDBACK -->
+        <div
+            id="caixa-feedback"
+            class="caixa-feedback"
+            aria-live="polite"
+            hidden
+        >
+
+            <h3 id="titulo-feedback"></h3>
+
+            <p id="texto-feedback"></p>
+
+            <button
+                id="botao-continuar"
+                class="botao botao-principal"
+            >
+                PRÓXIMA PERGUNTA →
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- TELA FINAL -->
+    <section id="tela-final" class="tela">
+
+        <div class="ampulheta" aria-hidden="true">🏆</div>
+
+        <p class="etiqueta">FIM DA MISSÃO</p>
+
+        <h2 id="titulo-final">
+            Missão concluída!
+        </h2>
+
+        <p id="mensagem-final"></p>
+
+
+        <!-- PLACAR -->
+        <div class="placar">
+
+            <span>SUA PONTUAÇÃO</span>
+
+            <strong id="pontuacao-final">
+                0/15
+            </strong>
+
+        </div>
+
+
+        <button id="botao-reiniciar" class="botao botao-principal">
+            ↻ JOGAR NOVAMENTE
+        </button>
+
+        <button id="botao-inicio-final" class="botao botao-secundario">
+            VOLTAR AO INÍCIO
+        </button>
+
+    </section>
+
+    <!-- TELA DE GAME OVER -->
+    <section id="tela-game-over" class="tela">
+
+        <div class="ampulheta ampulheta-game-over" aria-hidden="true">🌱</div>
+
+        <p class="etiqueta">DESAFIO ENCERRADO</p>
+
+        <h2>GAME OVER</h2>
+
+        <p id="mensagem-game-over" class="descricao">
+            Sua energia chegou a zero. Reveja as dicas e tente novamente.
+        </p>
+
+        <div class="placar placar-game-over">
+            <span>DESAFIOS CONCLUÍDOS</span>
+            <strong id="pontuacao-game-over">0/15</strong>
+        </div>
+
+        <button id="botao-inicio-game-over" class="botao botao-principal">
+            ↻ TENTAR NOVAMENTE
+        </button>
+
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <span>PLANEJAMENTO E ORGANIZAÇÃO FINANCEIRA</span>
+
+        <span>✦</span>
+
+        <span>gabriella saraiva • isabela kepe  • 3L</span>
+
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
